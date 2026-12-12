@@ -354,3 +354,11 @@ footer {
         transition: none !important;
     }
 }
+.credential-category {
+    margin-top: 32px;
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
