@@ -341,7 +341,15 @@ footer {
     html {
         scroll-behavior: auto;
     }
+.nav-links a[aria-current="page"] {
+    color: var(--accent);
+    font-weight: 600;
+}
 
+::selection {
+    background: var(--accent);
+    color: var(--background);
+}
     * {
         transition: none !important;
     }
